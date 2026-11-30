@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Don'tForget!</title>
+  <style>
+    :root {
+      --sky-top: #dcecff;
+      --sky-bot: #f5f9ff;
+      --card-bg: rgba(255, 255, 255, 0.9);
+      --border: #d7e7fb;
+      --ink: #1a2d4d;
+      --body: #3d5478;
+      --muted: #6c82a3;
+      --accent: #4889d4;
+      --pill-bg: #ebf4ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--body);
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bot) 55%, #ffffff 100%);
+      line-height: 1.65;
+      padding: 36px 18px 64px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--pill-bg);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      line-height: 1.2;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 10px 0 0;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1.4px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 26px;
+      box-shadow: 0 12px 28px rgba(43, 105, 171, 0.08);
+    }
+
+    .summary-box {
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .summary-box strong {
+      color: var(--accent);
+    }
+
+    h2 {
+      font-size: 19px;
+      color: var(--ink);
+      margin: 26px 0 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 15.5px;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 15.5px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">☁️ Don'tForget! · Privacy Policy</div>
+      <h1>Your routines stay on your phone.</h1>
+      <p class="subtitle">Effective Date: November 29, 2026 · iOS &amp; Android</p>
+    </header>
+
+    <section class="card">
+      <div class="summary-box">
+        <strong>The short version:</strong> Don'tForget! is built to be 100% local-first and private.
+        We do not require an account, we do not run tracking or advertising SDKs, and we never collect,
+        sell, or store your checklists, notes, or reminders on any server.
+      </div>
+
+      <h2>1. Data Stored on Your Device</h2>
+      <p>
+        Everything you create in Don'tForget! — including your departure checklists, checked timestamps,
+        quick notes, reminders, selected theme, optional display name, and notification preferences — is
+        saved locally on your device using on-device storage. This data never leaves your phone.
+      </p>
+
+      <h2>2. Zero Tracking, Analytics, or Ads</h2>
+      <p>
+        Don'tForget! contains no third-party analytics, no advertising frameworks, no behavioral profiling,
+        and no cross-app tracking.
+      </p>
+
+      <h2>3. Optional Weather Smart Tips (No GPS)</h2>
+      <p>
+        Weather Smart Tips are completely optional and turned off until you choose a city.
+      </p>
+      <ul>
+        <li>
+          <strong>No GPS or precise location access:</strong> Don'tForget! never asks for device location
+          permissions.
+        </li>
+        <li>
+          <strong>City forecast lookup:</strong> When you search for a city or enable Weather Smart Tips,
+          the app sends only the city query or selected city coordinates to the public
+          <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+          weather API to fetch today's forecast (such as rain chance or UV index) so it can suggest helpful
+          items like an umbrella or water tumbler.
+        </li>
+        <li>
+          You can disable Weather Smart Tips at any time in <strong>Settings → Weather Smart Tips</strong>.
+        </li>
+      </ul>
+
+      <h2>4. Local Notifications</h2>
+      <p>
+        Departure alerts, reminders, and optional 10-minute gentle follow-up nudges are scheduled directly
+        on your device using native iOS and Android local notifications. Don'tForget! does not use remote
+        push notification servers and does not collect device push tokens.
+      </p>
+
+      <h2>5. Sharing a Checklist</h2>
+      <p>
+        If you tap <strong>Share checklist</strong>, Don'tForget! opens your phone's native share sheet so
+        you can choose where to send the text copy (for example, Messages or Notes). Nothing is shared
+        automatically.
+      </p>
+
+      <h2>6. Deleting Your Data</h2>
+      <p>
+        Because all app data lives solely on your device, you have full control at all times:
+      </p>
+      <ul>
+        <li>Open <strong>Settings → Reset App to Fresh Start</strong> inside the app to erase all local data and scheduled alerts immediately.</li>
+        <li>Uninstalling Don'tForget! from your device removes all locally stored app data.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Don'tForget! does not collect personal information from anyone, including children under 13.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        If we ever add optional features that change how data is handled, we will update this page and
+        revise the effective date above before releasing the update.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        Have questions about privacy or Don'tForget!? Reach out anytime via our support contact listed on
+        the App Store / Google Play listing.
+      </p>
+    </section>
+
+    <footer>
+      Don'tForget! — A little reminder. A lot of peace of mind.
+    </footer>
+  </main>
+</body>
+</html>
